@@ -1,0 +1,58 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+
+/* tampilan hp */
+.box {
+    background-color: aquamarine;
+    height: 200px;
+    width: 200px;
+}
+
+.container {
+    display: grid;
+    grid-template-columns: 1fr;
+    row-gap: 20px;
+}
+
+/* tampilan tablet */
+@media (min-width: 768px) {
+    .container {
+        grid-template-columns: 1fr 1fr;
+    }
+
+    .box{
+        background-color: burlywood;
+    }
+
+    
+}
+
+/* tampilan laptop */
+@media (min-width: 1042px) {
+    .container {
+        grid-template-columns: 1fr 1fr 1fr;
+    }
+
+    .box{
+        background-color: burlywood;
+    }
+
+    
+}
+
+/* tampilan dekstop */
+@media (min-width: 1280px) {
+    .container {
+        grid-template-columns: 1fr 1fr 1fr 1fr;
+    }
+
+    .box{
+        background-color: burlywood;
+    }
+
+    
+}
